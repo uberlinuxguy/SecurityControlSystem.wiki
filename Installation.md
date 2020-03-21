@@ -12,7 +12,7 @@ These instructions are for installation with the keypad and keypad LCD above.  O
 1) Add a door.  
 2) Add a keypad near the door  
 3) Add a keypad LCD to the keypad  
-4) Program the keypad buttions:   
+4) Program the keypad buttons:   
 
     a) Number buttons should be programmed like with run args like this  
 
@@ -47,3 +47,9 @@ and register the new pad.
 
 ## Important Considerations
 - Make sure that the Programmable block running the Security Controller System, All Keypads being controlled by it, all keypad LCDs updated by it, and the doors controlled by it, are all owned by the same player.  This is particularly important when you are building a scenario!
+
+- The way the buttons show up in the action editor for the keypad mentioned above are as follows:
+
+
+        Page 1 - Buttons 1 through Buttons 9 map to numbers 1 through 9 on the keypad    
+        Page 2 - Button 1 is 0; Button 2 is Clear "C"; Button 3 is Ok`    
