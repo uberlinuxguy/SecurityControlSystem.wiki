@@ -18,7 +18,9 @@ These instructions are for installation with the keypad and keypad LCD above.  O
 
         1 KeypadName 
 
-    b) The button should trigger a run on the security controller PB and pass the args of the button pressed, a single space, and the name of the keypad  
+    b) `KeypadName` should be the name of the keypad you are modifying as it appears in the terminal.  It is Case Sensitive! You do not need to include the tag that gets added below, but the name should be **UNIQUE!  DEFAULT NAMES ARE NOT GOOD ENOUGH!**  
+
+    c) The button should trigger a run on the security controller PB and pass the args of the button pressed, a single space, and the name of the keypad  
 
 5) Add the custom data to the keypad  
 
@@ -29,12 +31,14 @@ These instructions are for installation with the keypad and keypad LCD above.  O
         passcode=1234:SUCCESS!  
         passcode=4321:Go In!  
 
-    b) The door_name is assigned the name of the door entrered in the terminal, it is currently recommended not to use spaces and not to have 2 doors with the same name 
+    b) The `door_name` is assigned the name of the door entrered in the terminal, it is currently recommended not to use spaces and not to have 2 doors with the same name 
  
-    c) The lcd_name is  assigned the name of the lcd entrered in the terminal.  The   
+    c) The `lcd_name` is  assigned the name of the lcd entrered in the terminal.  The   
 same recommendations apply for formatting  
 
-    d) Any number of passcodes can be specified with matching messages.  If codes are the  
+    d) `door_name` and `lcd_name` values are Case Sensitive!  They should match exactly what is in the terminal!
+
+    e) Any number of `passcodes` can be specified with matching messages.  If codes are the  
 same, the first one found will be used for the message.  
 
 6) add the following string to the keypad name "[keypad]"  The control program will pick up  
