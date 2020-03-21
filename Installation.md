@@ -12,7 +12,7 @@ These instructions are for installation with the keypad and keypad LCD above.  O
 1) Add a door.  
 2) Add a keypad near the door  
 3) Add a keypad LCD to the keypad  
-4) Program the keypad buttons:   
+4) Program the keypad buttons: (See a note in "Important Considerations" below)
 
     a) Number buttons should be programmed like with run args like this  
 
