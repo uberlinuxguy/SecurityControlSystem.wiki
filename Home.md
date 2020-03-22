@@ -3,4 +3,4 @@ This is the Wiki page for infomration related to using the Security Controller S
 Below are a few, hopefully helpful, links:  
 
 
-[Installation](https://github.com/uberlinuxguy/SecurityControlSystem/wiki/Installation)
+* [Installation](https://github.com/uberlinuxguy/SecurityControlSystem/wiki/Installation)
