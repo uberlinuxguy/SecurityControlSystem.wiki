@@ -44,6 +44,9 @@ same, the first one found will be used for the message.
 6) add the following string to the keypad name "[keypad]"  The control program will pick up  
 and register the new pad.
 
+## Exit switches
+If you add a button or a wall switch to open the door on the secure side, you can set the action to run the script with the arguments "CMD_OVERRIDE nameOfKeypad"  and it will open the door without entering a code.
+
 
 ## Important Considerations
 - Make sure that the Programmable block running the Security Controller System, All Keypads being controlled by it, all keypad LCDs updated by it, and the doors controlled by it, are all owned by the same player.  This is particularly important when you are building a scenario!
